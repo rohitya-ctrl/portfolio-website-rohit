@@ -1,0 +1,19 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+    text-align: center;
+}
+
+header {
+    background-color: red;
+    padding: 20px;
+}
+
+section {
+    margin: 20px 0;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+}
